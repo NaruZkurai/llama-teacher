@@ -1,0 +1,4 @@
+# Model weights are LARGE — keep them out of git.
+bones/*.gguf
+output/
+*.log
